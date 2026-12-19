@@ -57,3 +57,9 @@
 @keyframes success-glow{0%{box-shadow:0 0 0 0 #80b58088}100%{box-shadow:0 0 0 12px #80b58000}}
 @keyframes sparkle-trail{from{opacity:.6;transform:translateY(0)}to{opacity:1;transform:translateY(-8px)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.hero-copy>*,.tree-scene,.feed-card,.modal,.modal-backdrop{opacity:1}.primary:hover,.theme:hover,.feed-card:hover{transform:none!important}.santa-celebration{display:none}}
+
+/* Sound effects are an explicit opt-in. */
+.header-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px}
+.sound-toggle{display:flex;gap:6px;align-items:center;white-space:nowrap}
+.sound-toggle[aria-pressed="true"]{border-color:#eaca87;background:#eaca871a;color:#f9e4b5}
+@media(max-width:420px){.header-actions{gap:5px}.header-actions .outline{padding:9px 8px;font-size:12px}.sound-toggle{gap:3px}.sound-toggle span:first-child{font-size:14px}.brand{font-size:20px;gap:5px}.brand-icon{font-size:25px}}
